@@ -1,22 +1,22 @@
 {
   "username": "D-Arijit57",
-  "generated_at": "2026-12-04T14:51:28Z",
+  "generated_at": "2026-12-05T15:38:28Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-12-05"
+  },
+  "total_contributions": 2897,
+  "active_days": 256,
+  "avg_per_active_day": 11.3,
+  "current_streak": {
+    "length": 162,
+    "start": "2026-06-26",
     "end": "2026-12-04"
   },
-  "total_contributions": 2895,
-  "active_days": 255,
-  "avg_per_active_day": 11.4,
-  "current_streak": {
-    "length": 161,
-    "start": "2026-06-26",
-    "end": "2026-12-03"
-  },
   "longest_streak": {
-    "length": 161,
+    "length": 162,
     "start": "2026-06-26",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "best_day": {
     "date": "2026-06-28",
@@ -77,7 +77,7 @@
     },
     {
       "month": "2026-12",
-      "total": 11
+      "total": 13
     }
   ],
   "days": [
@@ -1559,6 +1559,10 @@
     },
     {
       "date": "2026-12-04",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
       "count": 0
     }
   ]
