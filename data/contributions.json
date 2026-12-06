@@ -1,22 +1,22 @@
 {
   "username": "D-Arijit57",
-  "generated_at": "2026-12-05T15:38:28Z",
+  "generated_at": "2026-12-06T15:40:06Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 2897,
-  "active_days": 256,
-  "avg_per_active_day": 11.3,
+  "total_contributions": 2883,
+  "active_days": 257,
+  "avg_per_active_day": 11.2,
   "current_streak": {
-    "length": 162,
+    "length": 164,
     "start": "2026-06-26",
-    "end": "2026-12-04"
+    "end": "2026-12-06"
   },
   "longest_streak": {
-    "length": 162,
+    "length": 164,
     "start": "2026-06-26",
-    "end": "2026-12-04"
+    "end": "2026-12-06"
   },
   "best_day": {
     "date": "2026-06-28",
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 0
-    },
-    {
       "month": "2025-12",
-      "total": 32
+      "total": 16
     },
     {
       "month": "2026-01",
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 13
+      "total": 15
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 16
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1563,7 +1531,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 1
     }
   ]
 }
